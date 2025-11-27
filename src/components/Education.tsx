@@ -55,6 +55,11 @@ const Education = () => {
               <span>{t('education.gpa')}: {education.gpa}</span>
             </div>
 
+            <div className="flex items-center text-gray-700 dark:text-gray-300 mb-6">
+              <Award className="w-5 h-5 rtl:ml-2 ltr:mr-2" />
+              <span>{t('education.graduation_Project')}: {education.graduation_Project}</span>
+            </div>
+
             <div>
               <h4 className="font-semibold text-gray-900 dark:text-white mb-3">
                 {t('education.coursework')}:

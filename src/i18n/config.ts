@@ -50,6 +50,7 @@ const resources = {
         degree: 'BS in Computers and Systems',
         university: 'Faculty of Engineering/Zagazig University',
         gpa: 'GPA',
+        graduation_Project:'Graduation Project',
         coursework: 'Coursework'
       },
       certifications: {
@@ -117,6 +118,7 @@ const resources = {
         degree: 'بكالوريوس الحاسبات والمنظومات',
         university: 'كلية الهندسة/جامعة الزقازيق',
         gpa: 'المعدل التراكمي',
+        graduation_Project:'مشروع التخرج',
         coursework: 'المقررات الدراسية'
       },
       certifications: {

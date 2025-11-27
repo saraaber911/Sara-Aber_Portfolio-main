@@ -88,6 +88,7 @@ export const education = {
   institution: 'Faculty of Engineering/Zagazig University',
   period: { start: 'Sept 2021', end: 'May 2025' },
   gpa: '2.8/4.0',
+  graduation_Project:'High Distinction (Excellent Grade)',
   coursework: ['Computer Architecture', 'Comparison of Learning Algorithms', 'Computational Theory']
 };
 
